@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyWings Travel Agency</title>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+/* ===== Hero Animation ===== */
+@keyframes heroFadeZoom {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.hero-text {
+  animation: heroFadeZoom 1.5s ease-out forwards;
+}
+
+/* ===== Card Hover Lift ===== */
+.destination-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== Pricing Table Hover ===== */
+.price-card {
+  transition: border 0.3s ease, transform 0.3s ease;
+}
+
+.price-card:hover {
+  border-color: orange;
+  transform: scale(1.03);
+}
+</style>
+</head>
+
+<body class="bg-sky-50 text-gray-800">
+
+<!-- ===== HEADER ===== -->
+<header class="bg-sky-600 text-white shadow-lg fixed w-full z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold">SkyWings Travel</h1>
+
+    <nav class="space-x-6 font-medium">
+      <a href="#" class="hover:text-yellow-300 transition">Home</a>
+      <a href="#destinations" class="hover:text-yellow-300 transition">Destinations</a>
+      <a href="#packages" class="hover:text-yellow-300 transition">Packages</a>
+      <a href="#contact" class="hover:text-yellow-300 transition">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="h-screen bg-cover bg-center flex items-center justify-center text-white text-center"
+style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+
+<div class="bg-black bg-opacity-50 p-8 rounded-xl hero-text">
+  <h2 class="text-5xl font-bold mb-4">Explore the World With Us</h2>
+  <p class="text-xl mb-6">Discover amazing destinations at exclusive deals</p>
+  <button class="bg-orange-500 px-6 py-3 rounded-lg hover:bg-orange-600 transition">
+    Start Your Journey
+  </button>
+</div>
+
+</section>
+
+<!-- ===== DESTINATIONS ===== -->
+<section id="destinations" class="py-16 max-w-7xl mx-auto px-6">
+
+<h2 class="text-4xl font-bold text-center mb-10">Popular Destinations</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<!-- Card 1 -->
+<div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" class="h-56 w-full object-cover">
+<div class="p-5">
+<h3 class="text-xl font-bold mb-2">Paris</h3>
+<p>Experience romance, art, and culture in the city of lights.</p>
+</div>
+</div>
+
+<!-- Card 2 -->
+<div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden">
+<img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4" class="h-56 w-full object-cover">
+<div class="p-5">
+<h3 class="text-xl font-bold mb-2">Maldives</h3>
+<p>Relax in crystal-clear waters and luxury beach resorts.</p>
+</div>
+</div>
+
+<!-- Card 3 -->
+<div class="destination-card bg-white rounded-xl shadow-lg overflow-hidden">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="h-56 w-full object-cover">
+<div class="p-5">
+<h3 class="text-xl font-bold mb-2">Dubai</h3>
+<p>Discover futuristic architecture and desert adventures.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- ===== PACKAGES ===== -->
+<section id="packages" class="bg-white py-16">
+
+<h2 class="text-4xl font-bold text-center mb-10">Travel Packages</h2>
+
+<div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 px-6">
+
+<!-- Basic -->
+<div class="price-card border rounded-xl shadow-md p-6 text-center">
+<h3 class="text-2xl font-bold mb-3">Basic</h3>
+<p class="text-3xl font-bold text-sky-600 mb-4">₹25,000</p>
+<ul class="mb-6 space-y-2">
+<li>3 Days Stay</li>
+<li>Standard Hotel</li>
+<li>City Tour</li>
+</ul>
+<button class="bg-sky-600 text-white px-6 py-2 rounded hover:bg-sky-700 transition">
+Book Now
+</button>
+</div>
+
+<!-- Premium -->
+<div class="price-card border-4 border-orange-500 rounded-xl shadow-lg p-6 text-center bg-orange-50">
+<span class="bg-orange-500 text-white px-3 py-1 rounded-full text-sm">Best Value</span>
+<h3 class="text-2xl font-bold mt-3 mb-3">Premium</h3>
+<p class="text-3xl font-bold text-orange-600 mb-4">₹45,000</p>
+<ul class="mb-6 space-y-2">
+<li>5 Days Stay</li>
+<li>Luxury Hotel</li>
+<li>Guided Tours</li>
+</ul>
+<button class="bg-orange-500 text-white px-6 py-2 rounded hover:bg-orange-600 transition">
+Book Now
+</button>
+</div>
+
+<!-- Luxury -->
+<div class="price-card border rounded-xl shadow-md p-6 text-center">
+<h3 class="text-2xl font-bold mb-3">Luxury</h3>
+<p class="text-3xl font-bold text-green-600 mb-4">₹85,000</p>
+<ul class="mb-6 space-y-2">
+<li>7 Days Stay</li>
+<li>5★ Resort</li>
+<li>All Activities Included</li>
+</ul>
+<button class="bg-green-600 text-white px-6 py-2 rounded hover:bg-green-700 transition">
+Book Now
+</button>
+</div>
+
+</div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact" class="bg-sky-700 text-white py-8 mt-12">
+
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h3 class="text-xl font-bold mb-3">Contact Us</h3>
+<p>Email: info@skywingstravel.com</p>
+<p>Phone: +91 98765 43210</p>
+
+<div class="mt-4 space-x-4">
+<a href="#" class="hover:text-yellow-300">Facebook</a>
+<a href="#" class="hover:text-yellow-300">Instagram</a>
+<a href="#" class="hover:text-yellow-300">Twitter</a>
+</div>
+
+<p class="mt-6 text-sm">© 2026 SkyWings Travel Agency</p>
+</div>
+
+</footer>
+
+</body>
+</html>
